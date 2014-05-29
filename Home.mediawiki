@@ -16,7 +16,7 @@ Don't forget to use [/ecologylab/BigSemanticsWrapperRepository/pull/new/master P
 Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/ecologylab/BigSemantics/wiki) for support.
 
 
-===Recommended Tools===
+===Tools===
 
 These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
 
