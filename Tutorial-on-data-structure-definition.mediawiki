@@ -1,4 +1,4 @@
-''Note: This is one of a series of tutorials for authoring meta-metadata wrapper.''
+''Note: This is one of a series of tutorials for authoring meta-metadata wrappers.''
 ==Overview==
 
 '''Wrappers''' conjoin information about different aspects of metadata: data structure, extraction rules, semantic actions, and presentation rules.
