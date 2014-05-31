@@ -11,6 +11,7 @@ This section will show you how to author your own wrapper for an unsupported web
 * [[Tutorial on semantic actions| Semantic actions]]
 * [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist#wiki-viewing-extracted-semantics Visualize semantics in MICE]
 * [[Tutorial on advanced wrapper features | Advanced wrapper features]]
+* [[Tutorial on Compiling Wrappers | Compiling Wrappers without Dev Assist]]
 
 Don't forget to use [/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
 Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/ecologylab/BigSemantics/wiki) for support.
