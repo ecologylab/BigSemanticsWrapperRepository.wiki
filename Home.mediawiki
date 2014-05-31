@@ -16,7 +16,9 @@ This section will show you how to author your own wrapper for an unsupported web
 Don't forget to use [/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
 Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/ecologylab/BigSemantics/wiki) for support.
 
+===Meta-Metadata Language===
 
+For a complete specification of the meta-metadata language, see [[/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers|here]]
 ===Tools===
 
 These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
