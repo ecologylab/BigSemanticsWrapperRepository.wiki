@@ -18,7 +18,7 @@ Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/e
 
 ===Meta-Metadata Language===
 
-For a complete specification of the meta-metadata language, see [[/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers|here]]
+For a complete specification of the meta-metadata language, see [/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers|here]
 ===Tools===
 
 These tools are not necessary but we have found them helpful in authoring meta-metadata. They help when locating information in a page's HTML and forming XPath expressions:
