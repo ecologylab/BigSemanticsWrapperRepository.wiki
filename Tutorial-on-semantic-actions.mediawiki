@@ -1,4 +1,4 @@
-====This tutorial will show you how to create useful semantic actions for the ''meta_metadata'' object ''urban_spoon_restaurant''.====
+This tutorial will show you how to create useful semantic actions for the ''meta_metadata'' object ''urban_spoon_restaurant''.
 
 All semantic actions must be placed within the ''meta_metadata'' tag of the object they are intended for. 
 
