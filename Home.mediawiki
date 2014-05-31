@@ -4,7 +4,7 @@ This section will show you how to author your own wrapper for an unsupported web
 
 ===Tutorials===
 
-* [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment | Check out code and set up a development environment]
+* [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Check out code and set up a development environment]
 * [[Tutorial on wrapper dev assist | Run the Wrapper Dev Assist]]
 * [[Tutorial on data structure definition | Define data structures]]
 * [[Tutorial on information extraction | Extract semantics]]
