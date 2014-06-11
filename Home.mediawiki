@@ -6,9 +6,10 @@ This section will show you how to author your own wrapper for an unsupported web
 
 * [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Check out code and set up a development environment]
 * [/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist Run the Wrapper Dev Assist]
-* [[Tutorial on data structure definition | Define data structures]]
-* [[Tutorial on Data Extraction | Extraction semantics]]
-* [[Tutorial on semantic actions| Semantic actions]]
+* Author Wrappers with Meta-Metadata
+** [[Tutorial on data structure definition | Data Model]]
+** [[Tutorial on Data Extraction | Extraction semantics]]
+** [[Tutorial on semantic actions| Semantic actions]]
 * [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist#wiki-viewing-extracted-semantics Visualize semantics in MICE]
 * [[Tutorial on advanced wrapper features | Advanced wrapper features]]
 * [[Tutorial on Compiling Wrappers | Compiling Wrappers without Dev Assist]]
