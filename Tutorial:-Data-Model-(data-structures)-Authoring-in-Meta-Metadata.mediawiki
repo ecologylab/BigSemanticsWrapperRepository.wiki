@@ -1,7 +1,7 @@
 ''Note: This is one of a series of tutorials for authoring meta-metadata wrappers.''
 ==Overview==
 
-'''Wrappers''' conjoin information about different aspects of metadata: data structure, extraction rules, semantic actions, and presentation rules.
+'''Wrappers''' use the Meta-Metadata language to specify integrated information about different aspects of metadata: data model (data structures), extraction rules, semantic actions, and presentation rules. Each wrapper tells what the data structure is, how to form instances of it from web pages and web services, and how to present the metadata to users.
 
 BigSemantics comes with a repository of wrappers for popular websites, including Google Search, Amazon products, and IMDB movies. However, there are still millions of websites that are not addressed by the existing wrappers, and you may want to use semantic data from one of them. To do that, you can author new wrappers for the website.
 
