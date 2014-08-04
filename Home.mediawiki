@@ -1,3 +1,13 @@
+The web is a heterogeneous and interconnected space of hypermedia.
+User tasks often require multiple metadata types and information sources.
+BigSemantics addresses this heterogeneity by providing a repository of meta-metadata wrappers supporting a wide range of types and sources, and a polymorphic type system that maximizes reuse.
+
+The repository includes wrappers ranging from everyday services such as Amazon Product, Trip Advisor, and Google Books, to professional digital libraries such as the ACM Digital Library and IEEE Xplore, as well as movies, games, blog posts, and so on. In the repository, wrappers written in the 
+[/ecologylab/BigSemantics/wiki/Meta-Metadata-Language-for-Wrappers meta-metadata language]
+are organized by '''inheritance''', in a hierarchical type system, making it easy to reuse and extend. 
+
+The repository is distributed with BigSemantics and is also [https://github.com/ecologylab/BigSemanticsWrapperRepository hosted on GitHub].
+
 It is possible that you want to work with semantics from a web site but BigSemantics has not yet provided support for that site. Don't worry, one of the advantages of using BigSemantics is that you can author your own wrapper and then be able to work with that site!
 
 This section will show you how to author your own wrapper for an unsupported web site. First, you need to set up a development environment. Then, you will learn about the in-and-outs of wrappers: defining data structures, extracting semantics, and attaching presentation semantics and semantic actions. The Wrapper Dev Assist tool can help you handle some details.
