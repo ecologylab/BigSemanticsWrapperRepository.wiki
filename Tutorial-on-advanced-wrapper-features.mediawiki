@@ -48,8 +48,9 @@ In this example, the field parser uses XPath "//h1" to retrieve the citation inf
 
 ''regex_split'' uses the regular expression as the delimiter to split the input string into a set of values, and assigns each of the value to an element in a collection (if there is more than one nested field in the collection, the field with ''field_parser_key'' set to $0 will have the value). For instance, the following example separates a list of comma (with spaces around) separated author names into a collection: 
 ```html
-<collection name="authors" xpath="...">
-
+<collection name="authors" child_type="author">
+  
+  <xpath>...</xpath>
   <field_parser name="regex_split" regex="\s*,\s*" />
 
     <scalar name="author_name" field_parser_key="$0" />
