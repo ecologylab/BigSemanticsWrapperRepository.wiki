@@ -191,7 +191,7 @@ The most widely used selectors specify the URL pattern for information resources
 : This matches against the beginning part of the hierarchy in a URL. This has been used in the example with UrbanSpoon.
 
 ; ''url_regex'' and ''url_regex_fragment''
-: These allow you to write a Regular Expression to match against the input URL. The former must match the whole input URL, while the latter can match a fragment of the input URL. When these are used, you must specify the ''domain'' attribute for the selector to limit matching for a specific domain, for performance considerations.
+: These allow you to write a Regular Expression to match against the input URL. The former must match the whole input URL, while the latter can match a fragment of the input URL. Expressions must be compliant with the Javascript flavor of regex, so things like lookbehinds are will not work. When these are used, you must specify the ''domain'' attribute for the selector to limit matching for a specific domain, for performance considerations.
 
 When ''url_stripped'' or ''url_regex'' is used, the selector can use inner element ''param'' to further matches URL query parameters. For example:
 
