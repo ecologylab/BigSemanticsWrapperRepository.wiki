@@ -1,8 +1,8 @@
-# Use Case 1: Cleaning URLs to Canonical Forms
+# Use Case 1: Canonical URLs
 
 This has to happen after downloading, since redirection can append tracking parameters to the original URL.
 
-# Use Case 2: Rewriting URLs to a Different Page (of the Same Metadata)
+# Use Case 2: URL Rewriting
 
 For example, rewrite a dynamic page URL to the one for the static page, which may be easier to extract.
 This has to happen before downloading.
