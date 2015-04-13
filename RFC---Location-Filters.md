@@ -1,12 +1,12 @@
-# Use Case 1: Canonical URLs
+## Use Case 1: Canonical URLs
 
 This has to happen after downloading, since redirection can append tracking parameters to the original URL.
 
-# Use Case 2: URL Rewriting
+## Use Case 2: URL Rewriting
 
 For example, rewrite a dynamic page URL to the one for the static page, which may be easier to extract.
 This has to happen before downloading.
 
-# Proposed Format
+## Proposed Format
 
 A majority of cases we have right now is for Use Case 1, but we do have cases for Use Case 2. The proposal is:
