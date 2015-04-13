@@ -1,1 +1,1 @@
-RFC: Location Filters
+1. [RFC: Location Filters](https://github.com/ecologylab/BigSemanticsWrapperRepository/wiki/RFC---Location-Filters)
