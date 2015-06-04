@@ -8,6 +8,6 @@ The compilers themselves are written in Java, using [https://github.com/ecologyl
 
 There are two ways of using the meta-metadata compiler for Java, depending on your scenario (the following assumes that you follow the the [https://github.com/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#conventional-folder-layout conventional folder layout]):
 
-* If you work in Eclipse, you can simply run <code>CompileMmdToJava.launch</code> in project <code>BigSemanticsSDK</code>. Also run <code>CompileMmdToCSharp.launch</code> if you use BigSemantics in a C#-based project.
+* If you work in Eclipse, you can simply run <code>CompileMmdToJava.launch</code> in project <code>BigSemanticsSDK</code>. Also run <code>CompileMmdToCSharp.launch</code> if you use BigSemantics in a C#-based project. You may need to refresh project <code>BigSemanticsGeneratedClassesJava</code> in Eclipse, since in some cases Eclipse fails to automatically recognize file changes.
 
 * If you don't have an Eclipse workspace set up, or you want to work from command line, you can run the Ant target <code>compile-wrappers-java</code> (and <code>compile-wrappers-csharp</code> if needed) in <code>BigSemanticsSDK/build.xml</code>. '''Using this method, you CANNOT change any built-in wrappers defined in "primitives.xml", such as <code><document></code>.'''
