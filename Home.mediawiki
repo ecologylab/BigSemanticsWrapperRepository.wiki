@@ -15,14 +15,13 @@ This section will show you how to author your own wrapper for an unsupported web
 ===Tutorials===
 
 * [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment Check out code and set up a development environment]
-* [/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist Run the Wrapper Dev Assist]
+* Compile wrappers and run the BigSemantics service, as explained in [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#authoring-wrappers-and-seeing-changes-in-action the workflow]
 * Author Wrappers with Meta-Metadata
 ** [[Tutorial: Data Model Authoring in Meta-Metadata | Data Model (data structures)]]
 ** [[Tutorial on Data Extraction | Extraction semantics]]
 ** [[Tutorial on semantic actions| Semantic actions]]
-* [https://github.com/ecologylab/BigSemantics/wiki/Tutorial-on-wrapper-dev-assist#wiki-viewing-extracted-semantics Visualize semantics in MICE]
-* [[Tutorial on advanced wrapper features | Advanced wrapper features]]
-* [[Tutorial on Compiling Wrappers | Compiling Wrappers without Dev Assist]]
+* Check out extraction results in browser as explained in [/ecologylab/BigSemantics/wiki/Check-out-code-and-set-up-development-environment#authoring-wrappers-and-seeing-changes-in-action the workflow], and iterate on wrappers. Note that after you edit wrappers, you'll need to re-compile them and restart the BigSemantics service.
+* When necessary, apply [[Tutorial on advanced wrapper features | advanced wrapper features]]
 
 Don't forget to use [/ecologylab/BigSemanticsWrapperRepository/pull/new/master Pull Requests] to share your wrappers to the world!
 Please refer to the [wiki for cross-platform BigSemantics] (https://github.com/ecologylab/BigSemantics/wiki) for support.
